@@ -13,4 +13,4 @@ You will need to download or clone the Nebulae v2 Github repository to obtain th
 
 Click on the button and the "Download ZIP" option will appear:
 
-![](https://github.com/andrewikenberry/qb_nebulae_v2/blob/master/resources/download_repo_screenshot.PNG)
+![](https://github.com/andrewikenberry/QB_Nebulae_V2/blob/master/Resources/download_repo_screenshot.PNG)
