@@ -23,3 +23,13 @@ git clone https://github.com/
 ```
 
 If you do not already have git installed, see [these instructions.](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+# Use a Github GUI client to clone the repository
+
+There are many available Github GUI clients. Here are some of the most commonly used. See instructions for cloning a repository in your specific application. 
+
+- [Github Desktop](https://desktop.github.com/)
+
+- [GitKraken](https://www.gitkraken.com/)
+
+- [Sourcetree](https://www.sourcetreeapp.com/)
